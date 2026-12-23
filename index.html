@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#101019"><meta name="description" content="A little digital universe made for you.">
+<title>For You, Always — 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="grain"></div>
+<header class="topbar">
+  <a class="wordmark" href="#0" aria-label="Go to beginning"><span class="mark">✳</span> FOR YOU, ALWAYS <small> / 2027</small></a>
+  <div class="top-actions"><span id="chapterCount">01 / 08</span><button class="sound-button" id="soundToggle" aria-label="Toggle music"><span id="soundIcon">♫</span><span id="soundLabel">SOUND OFF</span></button></div>
+</header>
+<main id="book">
+  <section class="page page-cover active" data-page="0" aria-label="Opening">
+    <div class="cover-orbit orbit-a"></div><div class="cover-orbit orbit-b"></div>
+    <div class="cover-content">
+      <p class="eyebrow">A DIGITAL LITTLE SOMETHING · MADE WITH LOVE</p>
+      <div class="cover-stamp">J + L<br><span>EST. US</span></div>
+      <h1>Somewhere<br>in this <em>universe,</em><br>it's always you.</h1>
+      <p class="cover-sub">A new chapter. A thousand little moments.<br>And one person I'd choose in every version of life.</p>
+      <button class="round-cta next" aria-label="Open the experience">OPEN THE LITTLE UNIVERSE <span>↗</span></button>
+    </div>
+    <div class="cover-foot"><span>SCROLL LESS. FEEL MORE.</span><span>01 — THE BEGINNING</span></div>
+  </section>
+
+  <section class="page page-transmission" data-page="1" aria-label="A message from the future">
+    <div class="section-index">02 / A MESSAGE FROM THE FUTURE</div>
+    <div class="transmission-layout">
+      <div class="signal-visual"><div class="signal-ring r1"></div><div class="signal-ring r2"></div><div class="signal-core">♡</div><div class="signal-coord">14° 35' N<br>121° 02' E</div><span class="signal-label">SIGNAL RECEIVED</span></div>
+      <div class="transmission-copy"><p class="eyebrow">INCOMING TRANSMISSION · 2027</p><h2>Hey, <em>love.</em><br>It's me. From the future.</h2><p>I don't know every little thing this year will bring. Maybe there will be busy days, unexpected plans, silly laughs, and moments we wish could last longer.</p><p>But I hope you never have to wonder if you're loved. In every ordinary day and every unexpected chapter, I want to keep showing you that you are.</p><div class="signature">Always on your side,<br><strong>your person ♡</strong></div></div>
+    </div>
+    <div class="page-bottom"><span>TRANSMISSION ENDS · LOVE REMAINS</span><button class="text-next next">KEEP GOING ↗</button></div>
+  </section>
+
+  <section class="page page-timeline" data-page="2" aria-label="Little moments">
+    <div class="section-index">03 / THE LITTLE UNIVERSE WE MAKE</div>
+    <div class="timeline-head"><p class="eyebrow">NOT A HIGHLIGHT REEL</p><h2>It's the <em>little things.</em></h2><p class="muted">The moments that might look small to everyone else, but mean the world to me.</p></div>
+    <div class="moment-grid">
+      <article class="moment-card moment-one"><span class="moment-no">01</span><div class="moment-art art-sun">☼</div><h3>THE RANDOM CHECK-INS</h3><p>“Have you eaten?” “Are you home?” Little questions that say, I care.</p></article>
+      <article class="moment-card moment-two"><span class="moment-no">02</span><div class="moment-art art-star">✳</div><h3>THE UNPLANNED LAUGHS</h3><p>When one silly thing turns an ordinary day into a favorite memory.</p></article>
+      <article class="moment-card moment-three"><span class="moment-no">03</span><div class="moment-art art-heart">♡</div><h3>THE QUIET COMFORT</h3><p>Knowing we can be ourselves, even when we don't have much to say.</p></article>
+      <article class="moment-card moment-four"><span class="moment-no">04</span><div class="moment-art art-moon">☾</div><h3>THE GOODNIGHT PROMISES</h3><p>Ending the day with a little reminder: you're never alone in this.</p></article>
+    </div>
+    <div class="page-bottom"><span>COLLECTING THE ORDINARY</span><button class="text-next next">NEXT MEMORY ↗</button></div>
+  </section>
+
+  <section class="page page-date" data-page="3" aria-label="Choose a date">
+    <div class="section-index">04 / YOUR NEXT LITTLE ADVENTURE</div>
+    <div class="date-layout"><div class="date-intro"><p class="eyebrow">THE DATE GENERATOR</p><h2>Let's make<br>a day <em>ours.</em></h2><p>Pick a mood and let the universe suggest our next date. No pressure, just a little adventure waiting for us.</p><div class="date-note">RULE NO. 01<br><strong>We show up for each other.</strong></div></div>
+      <div class="date-machine"><div class="machine-top"><span>DATE LAB / 2027</span><span class="live-dot">● READY</span></div><label for="dateMood">CHOOSE YOUR VIBE</label><select id="dateMood"><option value="cozy">Cozy & slow</option><option value="food">Food trip</option><option value="adventure">A little adventure</option><option value="movie">Movie night</option><option value="surprise">Surprise me</option></select><div class="date-result" id="dateResult"><span class="result-label">YOUR NEXT MISSION</span><strong id="dateTitle">A cozy café date</strong><p id="dateDesc">Find a cute spot, order something warm, and talk about everything and nothing.</p><span class="result-emoji" id="dateEmoji">☕</span></div><button class="machine-button" id="generateDate">GENERATE OUR DATE ↗</button><p class="tiny-note">A suggestion, not a reservation. The best part is being together.</p></div>
+    </div>
+    <div class="page-bottom"><span>DATE LAB · EXPERIMENT 004</span><button class="text-next next">NEXT ↗</button></div>
+  </section>
+
+  <section class="page page-constellation" data-page="4" aria-label="Promises">
+    <div class="section-index">05 / THINGS I WANT TO KEEP CHOOSING</div>
+    <div class="constellation-head"><p class="eyebrow">A SMALL CONSTELLATION OF PROMISES</p><h2>Not perfect.<br><em>Present.</em></h2><p>Tap a star. Each one holds something I want us to remember.</p></div>
+    <div class="star-field">
+      <button class="star-point s-a" data-promise="I'll listen, even when the words are hard to find.">✦<small>01</small></button>
+      <button class="star-point s-b" data-promise="I'll be patient with your heart and honest with mine.">✧<small>02</small></button>
+      <button class="star-point s-c" data-promise="I'll celebrate your wins, big or small, like they're my own.">✦<small>03</small></button>
+      <button class="star-point s-d" data-promise="I'll keep making time for us, not just when it's convenient.">✧<small>04</small></button>
+      <button class="star-point s-e" data-promise="I'll choose kindness when things get difficult.">✦<small>05</small></button>
+      <div class="constellation-lines"></div><div class="promise-display" id="promiseDisplay">Choose a star<br><span>and read what's written for you.</span></div>
+    </div>
+    <div class="page-bottom"><span>FIVE STARS · ONE INTENTION</span><button class="text-next next">NEXT ↗</button></div>
+  </section>
+
+  <section class="page page-video" data-page="5" aria-label="Video greeting">
+    <div class="section-index">06 / A LITTLE FACE-TO-FACE MOMENT</div>
+    <div class="video-layout"><div class="video-copy"><p class="eyebrow">PRESS PLAY WHEN YOU MISS ME</p><h2>A message<br>just for <em>you.</em></h2><p>Sometimes a written message isn't enough. So here's a little space for my voice, my face, and a reminder that I love you.</p><div class="video-caption">PRIVATE SCREENING<br><strong>ONE VIEWER: YOU ♡</strong></div></div>
+      <div class="video-frame"><video id="greetingVideo" controls playsinline preload="metadata" poster="assets/video-poster.jpg"><source src="video/video-greeting.mp4" type="video/mp4">Your browser does not support video playback.</video><div class="video-placeholder" id="videoPlaceholder"><div class="play-symbol">▶</div><strong>YOUR VIDEO GREETING GOES HERE</strong><span>Add your video as <code>video/video-greeting.mp4</code></span></div></div>
+    </div>
+    <div class="page-bottom"><span>TAKE YOUR TIME · I'M RIGHT HERE</span><button class="text-next next">NEXT ↗</button></div>
+  </section>
+
+  <section class="page page-letter" data-page="6" aria-label="A letter">
+    <div class="section-index">07 / OPEN WHEN YOU NEED A REMINDER</div>
+    <div class="letter-wrap"><div class="letter-side"><p class="eyebrow">A NOTE FOR YOUR HEART</p><div class="letter-seal">♡</div><span>FILE NO. 007<br>KEEP FOREVER</span></div><article class="letter-paper"><p class="letter-date">TO MY LOVEEY · ALWAYS</p><h2>Dear you,</h2><p>I hope this little corner of the internet reminds you how special you are to me.</p><p>I know love isn't just about saying the sweetest words. It's in the effort, the patience, the small ways we show up, and the choice to understand each other even on days that aren't easy.</p><p>I don't need every day to be perfect. I just want us to keep learning, laughing, growing, and making memories at our own pace.</p><p>Thank you for being part of my days. I hope I get to be part of many more of yours.</p><p class="letter-sign">Mahal na mahal kita.<br><em>Always, your person.</em> ♡</p></article></div>
+    <div class="page-bottom"><span>THIS NOTE DOES NOT EXPIRE</span><button class="text-next next">ONE LAST PAGE ↗</button></div>
+  </section>
+
+  <section class="page page-finale" data-page="7" aria-label="Final page">
+    <div class="final-glow"></div><div class="final-content"><p class="eyebrow">END OF THIS LITTLE EXPERIENCE · NOT THE STORY</p><div class="final-heart">♡</div><h2>Here's to more<br><em>you and me.</em></h2><p>More ordinary days. More random adventures. More reasons to smile.<br>And through it all, more choosing each other.</p><div class="final-sign">I LOVE YOU, LOVEEY.<br><span>IN EVERY LITTLE UNIVERSE.</span></div><button id="restart" class="round-cta">REVISIT OUR LITTLE UNIVERSE ↺</button></div>
+    <div class="cover-foot"><span>MADE WITH ALL MY HEART</span><span>2027 · ALWAYS</span></div>
+  </section>
+</main>
+<nav class="page-nav" aria-label="Page navigation"><button id="prevPage" aria-label="Previous page">←</button><div class="progress-track"><div id="progressFill"></div></div><button id="nextPage" aria-label="Next page">→</button></nav>
+<audio id="bgMusic" preload="auto" loop><source src="audio/libo-libong-buwan.mp3" type="audio/mpeg"></audio>
+<div id="musicHint" class="music-hint" role="status">Tap NEXT to start our song ♡</div>
+<script src="script.js"></script>
+</body></html>
