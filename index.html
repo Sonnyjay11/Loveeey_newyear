@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
 <head>
@@ -13,7 +14,7 @@
 
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="./style.css">
 </head>
 
 <body>
@@ -76,7 +77,6 @@
 
   </section>
 
-
   <!-- PAGE 2: MESSAGE FROM THE FUTURE -->
   <section class="page page-transmission" data-page="1" aria-label="A message from the future">
 
@@ -134,7 +134,6 @@
 
   </section>
 
-
   <!-- PAGE 3: OUR MOMENTS -->
   <section class="page page-timeline" data-page="2" aria-label="Our moments">
 
@@ -191,7 +190,6 @@
     </div>
 
   </section>
-
 
   <!-- PAGE 4: DATE GENERATOR -->
   <section class="page page-date" data-page="3" aria-label="Choose a date">
@@ -273,7 +271,6 @@
 
   </section>
 
-
   <!-- PAGE 5: PROMISES -->
   <section class="page page-constellation" data-page="4" aria-label="Promises">
 
@@ -330,7 +327,6 @@
 
   </section>
 
-
   <!-- PAGE 6: VIDEO GREETING -->
   <section class="page page-video" data-page="5" aria-label="Video greeting">
 
@@ -368,23 +364,11 @@
           playsinline
           webkit-playsinline
           preload="metadata"
-          poster="assets/video-poster.jpg"
+          width="100%"
         >
-          <source src="Greetings_under_25MB.mp4" type="video/mp4">
+          <source src="./Greetings_under_25MB.mp4" type="video/mp4">
           Your browser does not support video playback.
         </video>
-
-        <div class="video-placeholder" id="videoPlaceholder">
-
-          <div class="play-symbol">▶</div>
-
-          <strong>YOUR VIDEO GREETING GOES HERE</strong>
-
-          <span>
-            Your personal video message is waiting here.
-          </span>
-
-        </div>
 
         <p
           id="videoError"
@@ -404,7 +388,6 @@
     </div>
 
   </section>
-
 
   <!-- PAGE 7: LETTER -->
   <section class="page page-letter" data-page="6" aria-label="A letter">
@@ -471,7 +454,6 @@
 
   </section>
 
-
   <!-- PAGE 8: FINALE -->
   <section class="page page-finale" data-page="7" aria-label="Final page">
 
@@ -514,7 +496,6 @@
 
 </main>
 
-
 <!-- PAGE NAVIGATION -->
 <nav class="page-nav" aria-label="Page navigation">
 
@@ -528,54 +509,37 @@
 
 </nav>
 
-
-<!-- BACKGROUND MUSIC: FILE BESIDE INDEX.HTML -->
+<!-- BACKGROUND MUSIC -->
 <audio id="bgMusic" preload="auto" loop>
-  <source src="Libo.mp3" type="audio/mpeg">
+  <source src="./Libo.mp3" type="audio/mpeg">
   Your browser does not support audio playback.
 </audio>
-
 
 <div id="musicHint" class="music-hint" role="status">
   Tap OPEN THE UNIVERSE to start our song ♡
 </div>
 
+<script src="./script.js"></script>
 
-<script src="script.js"></script>
-
-
-<!-- VIDEO PLACEHOLDER AND ERROR HANDLING -->
+<!-- VIDEO ERROR HANDLING -->
 <script>
 document.addEventListener("DOMContentLoaded", function () {
 
   const video = document.getElementById("greetingVideo");
-  const placeholder = document.getElementById("videoPlaceholder");
   const errorMessage = document.getElementById("videoError");
 
   if (!video) return;
 
-  video.addEventListener("play", function () {
-    if (placeholder) placeholder.style.display = "none";
-    if (errorMessage) errorMessage.style.display = "none";
-  });
-
-  video.addEventListener("pause", function () {
-    if (video.currentTime === 0 && placeholder) {
-      placeholder.style.display = "flex";
+  video.addEventListener("error", function () {
+    if (errorMessage) {
+      errorMessage.style.display = "block";
     }
   });
 
-  video.addEventListener("ended", function () {
-    if (placeholder) placeholder.style.display = "flex";
-  });
-
-  video.addEventListener("error", function () {
-    if (errorMessage) errorMessage.style.display = "block";
-    if (placeholder) placeholder.style.display = "flex";
-  });
-
   video.addEventListener("loadeddata", function () {
-    if (errorMessage) errorMessage.style.display = "none";
+    if (errorMessage) {
+      errorMessage.style.display = "none";
+    }
   });
 
 });
